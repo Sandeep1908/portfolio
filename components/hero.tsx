@@ -138,7 +138,7 @@ export function Hero() {
               className="hover:bg-blue-600/10 hover:text-blue-600 transition-all"
             >
               <a
-                href="www.linkedin.com/in/sandeep-yadav-1908v"
+                href="https://www.linkedin.com/in/sandeep-yadav-1908v"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
