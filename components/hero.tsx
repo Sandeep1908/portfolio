@@ -48,18 +48,18 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9 }}
             className="mb-6"
           >
-            <motion.div
+      
+                <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, delay: 0.2 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
             >
               <AnimatedText
                 text="Sandeep Yadav"
                 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 text-balance bg-gradient-to-r from-blue-600 via-green-600 to-blue-600 bg-clip-text text-transparent text-center"
-                delay={0.6}
+                delay={0.5}
               />
             </motion.div>
             <motion.div
@@ -95,7 +95,7 @@ export function Hero() {
               <span className="relative z-10">View My Work</span>
               <ArrowDown className="ml-2 h-4 w-4 group-hover:translate-y-1 transition-transform relative z-10" />
               <motion.div
-                className="absolute inset-0 bg-gradient-to-r from-blue-600 to-green-600 opacity-0 group-hover:opacity-100 transition-opacity"
+                className="absolute inset-0 bg-gradient-to-r  opacity-0 group-hover:opacity-100 transition-opacity"
                 whileHover={{ scale: 1.05 }}
                 transition={{ type: "spring", stiffness: 400, damping: 10 }}
               />

@@ -165,7 +165,7 @@ export function Skills() {
                         >
                           <Badge
                             variant="secondary"
-                            className={`hover:bg-gradient-to-r hover:${category.color} hover:text-black transition-all duration-300 hover:scale-105 cursor-default`}
+                            className={`hover:bg-gradient-to-r hover:${category.color} hover:text-white transition-all duration-300 hover:scale-105 cursor-default`}
                           >
                             {skill.name}
                           </Badge>
